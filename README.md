@@ -316,3 +316,7 @@ Debugging & Problem Solving
 ⭐ **Thanks for visiting this repository.**
 
 </div>
+
+## Running and reviewing practicals
+
+For consistent SQL*Plus results, run the setup script for a practical before executing its dependent program. Review the output for both normal and exceptional cases, especially `SELECT INTO` queries that may return no rows or more than one row. Keep each screenshot associated with its matching practical source so the evidence can be checked independently.
