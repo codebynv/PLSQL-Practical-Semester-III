@@ -320,3 +320,13 @@ Debugging & Problem Solving
 ## Running and reviewing practicals
 
 For consistent SQL*Plus results, run the setup script for a practical before executing its dependent program. Review the output for both normal and exceptional cases, especially `SELECT INTO` queries that may return no rows or more than one row. Keep each screenshot associated with its matching practical source so the evidence can be checked independently.
+
+## PL/SQL exception-handling review
+
+When reviewing a practical that uses database queries or procedural blocks, check the behavior when assumptions are not met:
+
+- Test `SELECT INTO` with zero rows and with more than one row.
+- Use explicit exception handling where the exercise requires a controlled response.
+- Check cursor open, fetch, and close behavior in cursor-based programs.
+- Verify loop exit conditions so cursor and numeric loops terminate as intended.
+- Re-run the script from a clean SQL*Plus session when setup statements affect later output.
