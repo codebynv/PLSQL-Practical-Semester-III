@@ -330,3 +330,7 @@ When reviewing a practical that uses database queries or procedural blocks, chec
 - Check cursor open, fetch, and close behavior in cursor-based programs.
 - Verify loop exit conditions so cursor and numeric loops terminate as intended.
 - Re-run the script from a clean SQL*Plus session when setup statements affect later output.
+
+## Query result verification
+
+For each practical query, verify the selected columns and filtering conditions against a small known dataset. When joins or grouping are involved, check row counts and aggregate values so duplicate matches do not silently inflate the result.
