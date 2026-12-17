@@ -334,3 +334,7 @@ When reviewing a practical that uses database queries or procedural blocks, chec
 ## Query result verification
 
 For each practical query, verify the selected columns and filtering conditions against a small known dataset. When joins or grouping are involved, check row counts and aggregate values so duplicate matches do not silently inflate the result.
+
+## Cursor lifecycle checks
+
+For explicit and parameterized cursors, verify declaration, opening, fetching, exit conditions, and closing. Include a no-row result and confirm that cursor attributes are checked at the correct point in the fetch loop.
