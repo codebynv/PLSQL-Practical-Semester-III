@@ -338,3 +338,7 @@ For each practical query, verify the selected columns and filtering conditions a
 ## Cursor lifecycle checks
 
 For explicit and parameterized cursors, verify declaration, opening, fetching, exit conditions, and closing. Include a no-row result and confirm that cursor attributes are checked at the correct point in the fetch loop.
+
+## Transaction control practice
+
+For practicals using `COMMIT` and `ROLLBACK`, identify the transaction boundary before running statements. Verify which changes are persisted, which are undone, and how savepoints affect only the intended part of the transaction.
