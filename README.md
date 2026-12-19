@@ -342,3 +342,14 @@ For explicit and parameterized cursors, verify declaration, opening, fetching, e
 ## Transaction control practice
 
 For practicals using `COMMIT` and `ROLLBACK`, identify the transaction boundary before running statements. Verify which changes are persisted, which are undone, and how savepoints affect only the intended part of the transaction.
+
+## Cursor practice and tracing notes
+
+When working through cursor programs, trace the lifecycle explicitly:
+
+- Identify the query associated with the cursor and the rows it can return.
+- Distinguish cursor declaration from opening and fetching.
+- Track the current row after each fetch operation.
+- Check the loop's exit condition so the final fetch does not cause an invalid read.
+- Close an explicitly managed cursor after processing is complete.
+- Record the expected output for both an empty result set and a result containing multiple rows.
