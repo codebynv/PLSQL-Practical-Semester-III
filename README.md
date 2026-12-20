@@ -353,3 +353,14 @@ When working through cursor programs, trace the lifecycle explicitly:
 - Check the loop's exit condition so the final fetch does not cause an invalid read.
 - Close an explicitly managed cursor after processing is complete.
 - Record the expected output for both an empty result set and a result containing multiple rows.
+
+## Exception propagation practice
+
+Trace how PL/SQL handles errors across nested blocks and procedure calls:
+
+- Identify the block in which an exception is first raised.
+- Check whether a local handler handles it or allows it to propagate outward.
+- Distinguish predefined exceptions from user-defined exceptions.
+- Use `RAISE` or `RAISE_APPLICATION_ERROR` when the program needs to report a meaningful failure.
+- Avoid swallowing an exception when the calling block needs to know the operation failed.
+- Record the expected message and database state after each error path.
