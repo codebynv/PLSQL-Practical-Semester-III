@@ -364,3 +364,14 @@ Trace how PL/SQL handles errors across nested blocks and procedure calls:
 - Use `RAISE` or `RAISE_APPLICATION_ERROR` when the program needs to report a meaningful failure.
 - Avoid swallowing an exception when the calling block needs to know the operation failed.
 - Record the expected message and database state after each error path.
+
+## Procedure and function comparison practice
+
+Use a small PL/SQL example to distinguish procedures from functions:
+
+- Identify whether the operation is intended to return a value.
+- Check how input parameters are declared and passed.
+- Trace how a function's return value is consumed by its caller.
+- Review when an OUT or IN OUT parameter is appropriate for a procedure.
+- Keep database changes and returned results clearly documented.
+- Include one normal call and one invalid-input case in the practice notes.
