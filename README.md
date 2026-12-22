@@ -375,3 +375,8 @@ Use a small PL/SQL example to distinguish procedures from functions:
 - Review when an OUT or IN OUT parameter is appropriate for a procedure.
 - Keep database changes and returned results clearly documented.
 - Include one normal call and one invalid-input case in the practice notes.
+
+
+## Database Indexing Practice
+
+Compare query behavior before and after adding an index to a frequently filtered or joined column. Use the execution plan to check whether the index is useful, and consider the write and storage cost. Avoid adding indexes blindly to every column; document the query pattern that justifies each index.
