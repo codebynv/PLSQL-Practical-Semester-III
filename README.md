@@ -380,3 +380,8 @@ Use a small PL/SQL example to distinguish procedures from functions:
 ## Database Indexing Practice
 
 Compare query behavior before and after adding an index to a frequently filtered or joined column. Use the execution plan to check whether the index is useful, and consider the write and storage cost. Avoid adding indexes blindly to every column; document the query pattern that justifies each index.
+
+
+## Constraint Validation Practice
+
+Use primary-key, foreign-key, unique, not-null, and check constraints to enforce data rules at the database boundary. Test both valid and invalid inserts and updates, and confirm that constraint failures leave the database in a consistent state. Prefer declarative constraints for rules the database can enforce directly.
