@@ -385,3 +385,8 @@ Compare query behavior before and after adding an index to a frequently filtered
 ## Constraint Validation Practice
 
 Use primary-key, foreign-key, unique, not-null, and check constraints to enforce data rules at the database boundary. Test both valid and invalid inserts and updates, and confirm that constraint failures leave the database in a consistent state. Prefer declarative constraints for rules the database can enforce directly.
+
+
+## Join Cardinality and Duplicate Rows
+
+When joining related tables, verify the expected relationship cardinality and check whether one-to-many joins multiply result rows. Use the correct join keys and aggregate only after understanding the row-level result. Test with records that have multiple related rows to catch accidental double counting.
