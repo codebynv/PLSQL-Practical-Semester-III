@@ -390,3 +390,8 @@ Use primary-key, foreign-key, unique, not-null, and check constraints to enforce
 ## Join Cardinality and Duplicate Rows
 
 When joining related tables, verify the expected relationship cardinality and check whether one-to-many joins multiply result rows. Use the correct join keys and aggregate only after understanding the row-level result. Test with records that have multiple related rows to catch accidental double counting.
+
+
+## Exception Handling in PL/SQL
+
+Use an exception section to handle expected runtime failures and provide meaningful outcomes to the caller. Handle specific exceptions where possible, use `WHEN OTHERS` only as a deliberate fallback, and re-raise errors when hiding them would make the transaction appear successful. Test both normal execution and failure paths.
